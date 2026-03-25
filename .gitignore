@@ -1,0 +1,14 @@
+.env
+.venv
+__pycache__
+.env.example
+node_modules
+.next
+
+*.db
+*.bin
+*.pdf
+*.pickle
+*.sqlite3
+
+*.md

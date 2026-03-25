@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #115E59; /* Dark Teal */
+  --color-brand-secondary: #0D9488; /* Teal */
+  --color-brand-accent: #B45309; /* Gold or orange accent if needed, derived from earlier */
+  --color-surface-mint: #E6F4F1; /* Mint backdrop */
+  
+  --font-sans: 'Inter', 'Lato', sans-serif;
+  --font-serif: 'EB Garamond', serif;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 font-sans antialiased;
+  }
+}

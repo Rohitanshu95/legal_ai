@@ -1,0 +1,33 @@
+# Core framework
+fastapi
+uvicorn[standard]
+
+# Database (SQLite via SQLAlchemy)
+sqlalchemy
+
+# LLM & RAG
+openai
+google-generativeai
+langchain
+langchain-core
+langchain-openai
+langchain-google-genai
+langchain-chroma
+chromadb
+
+# Document parsers
+pymupdf
+python-docx
+
+# Document export (PDF)
+reportlab
+
+# File handling
+python-multipart
+aiofiles
+
+# Utilities
+pydantic
+pydantic-settings
+python-dotenv
+httpx
