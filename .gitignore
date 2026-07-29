@@ -1,14 +1,91 @@
+# ==========================================
+# Environment & Secrets (DO NOT COMMIT)
+# ==========================================
 .env
-.venv
-__pycache__
-.env.example
-node_modules
-.next
+*.env
+!.env.example
 
-*.db
-*.bin
-*.pdf
-*.pickle
+# ==========================================
+# Python Caches & Virtual Environments
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ==========================================
+# Database & Heavy Vector Databases (ChromaDB / SQLite)
+# ==========================================
 *.sqlite3
+*.sqlite
+*.db
+chroma_db/
+backend/chroma_db/
+backend/*.db
+backend/poc.db
 
-*.md
+# ==========================================
+# User Uploads, Output Media & Test Files
+# ==========================================
+backend/app/uploads/
+backend/app/modules/document_assist/uploads/
+backend/app/modules/odia_ai/test_output/
+backend/app/modules/odia_ai/test_ocr_output/
+backend/app/modules/odia_ai/test_output_multiformat/
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tiff
+*.webp
+*.pdf
+*.docx
+*.doc
+*.xlsx
+*.csv
+
+# Exceptions for frontend assets
+!frontend/src/assets/**/*
+
+# ==========================================
+# Node.js / React Frontend Caches & Builds
+# ==========================================
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+.next/
+.out/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ==========================================
+# IDE & OS System Files
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Logs & Temporary Files
+# ==========================================
+*.log
+*.tmp
+*.bak

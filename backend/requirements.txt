@@ -15,9 +15,11 @@ langchain-google-genai
 langchain-chroma
 chromadb
 
-# Document parsers
+# Document parsers & OCR
 pymupdf
 python-docx
+pytesseract
+pillow
 
 # Document export (PDF)
 reportlab

@@ -1,11 +1,9 @@
 import React from 'react';
-import { IconBook2, IconMenu2, IconX, IconFileText, IconScale, IconFileInvoice } from '@tabler/icons-react';
+import { IconBook2, IconMenu2, IconX, IconFileText } from '@tabler/icons-react';
 
 const iconMap = {
   'Knowledge Base': { icon: IconBook2, color: 'text-blue-500', bg: 'bg-blue-50' },
   'Document Assist': { icon: IconFileText, color: 'text-green-500', bg: 'bg-green-50' },
-  'Counter Affidavit': { icon: IconScale, color: 'text-amber-500', bg: 'bg-amber-50' },
-  'Writ Appeal': { icon: IconFileInvoice, color: 'text-red-500', bg: 'bg-red-50' },
 };
 
 const Header = ({ activeTab }) => {

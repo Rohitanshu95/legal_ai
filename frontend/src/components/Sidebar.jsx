@@ -3,9 +3,8 @@ import {
   IconBook2,
   IconFileText,
   IconScale,
-  IconFileInvoice,
-  IconUserCircle,
-  IconGavel
+  IconGavel,
+  IconLanguage
 } from '@tabler/icons-react';
 import clsx from 'clsx';
 import { twMerge } from 'tailwind-merge';
@@ -31,17 +30,10 @@ const MENU_ITEMS = [
     inactiveIconColor: 'text-white'
   },
   {
-    name: 'Counter Affidavit',
-    icon: IconScale,
+    name: 'Odia Document AI',
+    icon: IconLanguage,
     iconBg: 'bg-transparent',
-    inactiveIconBg: 'bg-amber-500',
-    inactiveIconColor: 'text-white'
-  },
-  {
-    name: 'Writ Appeal',
-    icon: IconFileInvoice,
-    iconBg: 'bg-transparent',
-    inactiveIconBg: 'bg-red-500',
+    inactiveIconBg: 'bg-teal-600',
     inactiveIconColor: 'text-white'
   }
 ];

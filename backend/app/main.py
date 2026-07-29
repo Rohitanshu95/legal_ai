@@ -7,6 +7,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from app.models.db import init_db
 from app.core.config import get_settings
 from app.api import kb, admin, docassist, audit, writ, generation
+from app.modules.odia_ai.router import router as odia_router
 
 settings = get_settings()
 
@@ -28,7 +29,7 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(
     title="Legal AI Assistant — POC",
-    description="Knowledge Base · Document Assist · Writ Appeal Generator",
+    description="Knowledge Base · Document Assist · Writ Appeal Generator · Odia Document AI",
     version="1.0.0",
     lifespan=lifespan,
 )
@@ -47,6 +48,7 @@ app.include_router(writ.router, prefix="/api/writ", tags=["Writ Appeal"])
 app.include_router(generation.router, prefix="/api/generation", tags=["Counter Affidavit"])
 app.include_router(admin.router, prefix="/api/admin", tags=["Admin"])
 app.include_router(audit.router, prefix="/api/audit", tags=["Audit"])
+app.include_router(odia_router, prefix="/api/v1", tags=["Odia Document AI"])
 
 @app.get("/health", tags=["Health"])
 def health():
